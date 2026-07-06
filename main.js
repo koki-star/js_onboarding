@@ -8,9 +8,6 @@
 */
 
 
-// const output = fizzBuzz();
-// console.log(output);
-
 for (let i = 1; i <= 100; i++) {
     console.log(fizzBuzz(i));
 }
